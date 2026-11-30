@@ -46,7 +46,11 @@ class CalendarParser(HTMLParser):
 def read_calendar(today):
     request = Request(
         f"https://github.com/users/{PROFILE}/contributions",
-        headers={"User-Agent": "GitHub profile activity card", "Accept-Language": "en"},
+        headers={
+            "User-Agent": "GitHub profile activity card",
+            "Accept-Language": "en",
+            "Cache-Control": "no-cache",
+        },
     )
     with urlopen(request, timeout=30) as response:
         parser = CalendarParser()
