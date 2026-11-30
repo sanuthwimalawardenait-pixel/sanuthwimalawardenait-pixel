@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="433" viewBox="0 0 960 433" role="img" aria-labelledby="title desc">
+  <title id="title">Focus areas and toolkit</title>
+  <desc id="desc">Data Science, Data Analytics, Software Development, and AI and Machine Learning. Core toolkit: Python and Java.</desc>
+  <defs>
+    <linearGradient id="card" x2="0" y2="1">
+      <stop stop-color="#15120C"/>
+      <stop offset="1" stop-color="#080807"/>
+    </linearGradient>
+    <rect id="tile" width="444" height="126" fill="url(#card)" stroke="#C7A65A" stroke-opacity=".58"/>
+  </defs>
+  <rect width="960" height="433" fill="#080807"/>
+  <rect x="12" y="12" width="936" height="409" fill="none" stroke="#C7A65A" stroke-opacity=".38"/>
+  <g>
+    <use href="#tile" x="28" y="28"/>
+    <use href="#tile" x="488" y="28"/>
+    <use href="#tile" x="28" y="171"/>
+    <use href="#tile" x="488" y="171"/>
+  </g>
+  <g fill="none" stroke="#C7A65A" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M53 104h33m-29-1V91m8 12V80m8 23V92m8 11V69"/>
+    <path d="M515 101l10-11 9 4 12-19m-32 31h35"/>
+    <path d="M63 213l-9 10 9 10m13-20 9 10-9 10m-3-24-7 28"/>
+    <path d="M516 213l13 11 17-14m-17 14 14 12"/>
+    <circle cx="516" cy="213" r="3.5" fill="#080807"/>
+    <circle cx="529" cy="224" r="3.5" fill="#080807"/>
+    <circle cx="546" cy="210" r="3.5" fill="#080807"/>
+    <circle cx="543" cy="236" r="3.5" fill="#080807"/>
+  </g>
+  <g fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="30">
+    <text x="104" y="83">Data Science</text>
+    <text x="564" y="83">Data Analytics</text>
+    <text x="104" y="226">Software Development</text>
+    <text x="564" y="226">AI &amp; Machine Learning</text>
+  </g>
+  <g fill="#D0C6B0" font-family="Arial, Helvetica, sans-serif" font-size="19">
+    <text x="104" y="115">Finding patterns in data</text>
+    <text x="564" y="115">Explaining what the numbers mean</text>
+    <text x="104" y="258">Building with Python and Java</text>
+    <text x="564" y="258">Exploring practical applications</text>
+  </g>
+  <path d="M44 320H916" stroke="#C7A65A" opacity=".31"/>
+  <g font-family="Arial, Helvetica, sans-serif">
+    <text x="44" y="376" fill="#C7A65A" font-size="19" letter-spacing="2">CORE TOOLKIT</text>
+    <g fill="#15120C" stroke="#C7A65A" stroke-opacity=".64">
+      <rect x="242" y="345" width="128" height="47"/>
+      <rect x="382" y="345" width="115" height="47"/>
+    </g>
+    <text x="306" y="376" fill="#FFFFFF" text-anchor="middle" font-size="21">Python</text>
+    <text x="439.5" y="376" fill="#FFFFFF" text-anchor="middle" font-size="21">Java</text>
+  </g>
+</svg>
