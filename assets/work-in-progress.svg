@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="276" viewBox="0 0 960 276" role="img" aria-labelledby="title desc">
+  <title id="title">Work in progress</title>
+  <desc id="desc">Sanuth is building Ceylon SW Creative Co as its founder and developing a personal portfolio to share projects and lessons learned.</desc>
+  <rect width="960" height="276" fill="#080807"/>
+  <rect x="12" y="12" width="936" height="252" fill="none" stroke="#C7A65A" stroke-opacity=".62"/>
+  <path d="M50 137H910" stroke="#C7A65A" stroke-opacity=".26"/>
+  <g fill="none" stroke="#C7A65A" stroke-width="1.8">
+    <path d="m66 59 13 13-13 13-13-13zM66 167l13 13-13 13-13-13z"/>
+  </g>
+  <g fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="31">
+    <text x="104" y="82">Ceylon SW Creative Co</text>
+    <text x="104" y="190">Personal portfolio</text>
+  </g>
+  <g fill="#D0C6B0" font-family="Arial, Helvetica, sans-serif" font-size="20">
+    <text x="104" y="114">Building the company as its founder</text>
+    <text x="104" y="222">A place to share projects and lessons learned</text>
+  </g>
+  <g fill="#15120C" stroke="#C7A65A" stroke-opacity=".62">
+    <rect x="722" y="53" width="185" height="39"/>
+    <rect x="722" y="161" width="185" height="39"/>
+  </g>
+  <g fill="#C7A65A" font-family="Arial, Helvetica, sans-serif" font-size="15" letter-spacing="1.6" text-anchor="middle">
+    <text x="814.5" y="78">IN DEVELOPMENT</text>
+    <text x="814.5" y="186">IN DEVELOPMENT</text>
+  </g>
+</svg>
