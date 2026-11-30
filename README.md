@@ -14,11 +14,9 @@ I’m a **Data Science undergraduate** and a **Python and Java developer**. I’
 
 ## In development
 
-**Ceylon SW Creative Co**  
-I’m the founder of Ceylon SW Creative Co and I’m currently building the company.
-
-**Personal portfolio**  
-I’m putting together a place to share my projects and what I learned building them.
+<p align="center">
+  <img src="./assets/work-in-progress.svg" alt="Ceylon SW Creative Co, which I am building as its founder, and my personal portfolio are both in development." width="100%" />
+</p>
 
 ## GitHub activity
 
