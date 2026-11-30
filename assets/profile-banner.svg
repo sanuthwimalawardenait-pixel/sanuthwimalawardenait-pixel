@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+  <title id="title">Sanuth Wimalawardena</title>
+  <desc id="desc">Data Science Undergraduate, Python and Java Developer</desc>
+  <rect width="1200" height="320" fill="#080807"/>
+  <rect x="34" y="34" width="1132" height="252" rx="3" fill="none" stroke="#C7A65A" stroke-opacity=".48"/>
+  <path d="M870 34h296v252H870" fill="#C7A65A" fill-opacity=".035"/>
+  <circle cx="1018" cy="160" r="91" fill="none" stroke="#C7A65A" stroke-opacity=".16"/>
+  <circle cx="1018" cy="160" r="66" fill="none" stroke="#C7A65A" stroke-opacity=".25"/>
+  <circle cx="1018" cy="160" r="40" fill="none" stroke="#C7A65A" stroke-opacity=".38"/>
+  <path d="M940 160h156M1018 82v156" stroke="#C7A65A" stroke-opacity=".18"/>
+  <circle cx="1018" cy="160" r="4" fill="#C7A65A"/>
+  <path d="M80 87h48" stroke="#C7A65A" stroke-width="2"/>
+  <text x="80" y="145" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="45" letter-spacing="1.4">SANUTH</text>
+  <text x="80" y="194" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="1">WIMALAWARDENA</text>
+  <text x="82" y="235" fill="#C7A65A" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="3.2">DATA SCIENCE  ·  SOFTWARE  ·  IDEAS</text>
+  <path d="M80 258h405" stroke="#C7A65A" stroke-opacity=".5"/>
+</svg>
