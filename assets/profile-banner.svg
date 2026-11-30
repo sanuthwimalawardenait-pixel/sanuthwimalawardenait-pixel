@@ -1,17 +1,23 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
   <title id="title">Sanuth Wimalawardena</title>
-  <desc id="desc">Data Science Undergraduate, Python and Java Developer</desc>
-  <rect width="1200" height="320" fill="#080807"/>
-  <rect x="34" y="34" width="1132" height="252" rx="3" fill="none" stroke="#C7A65A" stroke-opacity=".48"/>
-  <path d="M870 34h296v252H870" fill="#C7A65A" fill-opacity=".035"/>
-  <circle cx="1018" cy="160" r="91" fill="none" stroke="#C7A65A" stroke-opacity=".16"/>
-  <circle cx="1018" cy="160" r="66" fill="none" stroke="#C7A65A" stroke-opacity=".25"/>
-  <circle cx="1018" cy="160" r="40" fill="none" stroke="#C7A65A" stroke-opacity=".38"/>
-  <path d="M940 160h156M1018 82v156" stroke="#C7A65A" stroke-opacity=".18"/>
-  <circle cx="1018" cy="160" r="4" fill="#C7A65A"/>
-  <path d="M80 87h48" stroke="#C7A65A" stroke-width="2"/>
-  <text x="80" y="145" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="45" letter-spacing="1.4">SANUTH</text>
-  <text x="80" y="194" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="38" letter-spacing="1">WIMALAWARDENA</text>
-  <text x="82" y="235" fill="#C7A65A" font-family="Arial, Helvetica, sans-serif" font-size="14" letter-spacing="3.2">DATA SCIENCE  ·  SOFTWARE  ·  IDEAS</text>
-  <path d="M80 258h405" stroke="#C7A65A" stroke-opacity=".5"/>
+  <desc id="desc">Data Science and Software Development. A white serif name and gold SW monogram on a near-black field.</desc>
+
+  <rect width="1200" height="420" fill="#080807"/>
+  <g fill="none" stroke="#C7A65A">
+    <rect x="22" y="22" width="1156" height="376" opacity=".72"/>
+    <rect x="31" y="31" width="1138" height="358" opacity=".26"/>
+    <path d="M22 63V22h41m1074 0h41v41M22 357v41h41m1074 0h41v-41" stroke-width="3"/>
+    <path d="M600 54l68 57-68 57-68-57z" opacity=".9"/>
+    <path d="M600 65l55 46-55 46-55-46z" opacity=".34"/>
+    <path d="M431 111h85m168 0h85" opacity=".44"/>
+    <path d="M500 323h77m46 0h77" opacity=".55"/>
+  </g>
+
+  <g fill="#C7A65A">
+    <path d="M431 107l4 4-4 4-4-4zM769 107l4 4-4 4-4-4zM600 318l5 5-5 5-5-5z"/>
+    <text x="600" y="124" text-anchor="middle" font-family="Georgia, 'Times New Roman', serif" font-size="33" letter-spacing="1">SW</text>
+    <text x="600" y="288" text-anchor="middle" font-family="Arial, Helvetica, sans-serif" font-size="24" letter-spacing="3">DATA SCIENCE &amp; SOFTWARE DEVELOPMENT</text>
+  </g>
+
+  <text x="600" y="233" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif" font-size="82">Sanuth Wimalawardena</text>
 </svg>
