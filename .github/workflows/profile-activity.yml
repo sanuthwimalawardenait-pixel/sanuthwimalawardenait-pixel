@@ -1,0 +1,37 @@
+name: Refresh profile activity
+
+on:
+  schedule:
+    - cron: '23 4 * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/profile-activity.yml'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-activity
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
+      - name: Render public contribution calendar
+        run: python3 scripts/render_activity.py
+      - name: Publish the refreshed card
+        run: |
+          if git diff --quiet -- assets/activity.svg; then
+            exit 0
+          fi
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add -- assets/activity.svg
+          git commit -m 'Refresh profile activity card'
+          git pull --rebase origin main
+          git push origin HEAD:main
