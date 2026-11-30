@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/profile-banner.svg" alt="Sanuth Wimalawardena — Data Science &amp; Software Development" width="100%" />
+  <img src="./assets/profile-banner-animated.svg" alt="Sanuth Wimalawardena — Data Science &amp; Software Development" width="100%" />
 </p>
 
 ## About me
