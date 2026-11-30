@@ -26,4 +26,4 @@ I’m a **Data Science undergraduate** and a **Python and Java developer**. I’
   </a>
 </p>
 
-<sub>Counts reflect the activity visible on my public GitHub contribution calendar.</sub>
+<sub>This dashboard checks my public GitHub contribution calendar every 15 minutes and updates as counts change.</sub>
