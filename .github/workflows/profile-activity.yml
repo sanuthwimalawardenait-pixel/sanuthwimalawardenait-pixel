@@ -22,13 +22,14 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - name: Render activity chart and Singularity artwork
+      - name: Render charts, terrain, and Singularity artwork
         run: |
           python3 scripts/render_activity.py --calendar-json "$RUNNER_TEMP/profile-calendar.json"
+          python3 scripts/render_terrain.py "$RUNNER_TEMP/profile-calendar.json"
           node scripts/singularity/render.mjs "$RUNNER_TEMP/profile-calendar.json"
       - name: Publish refreshed profile artwork
         run: |
-          git add -- assets/activity.svg assets/singularity-hero.svg assets/singularity-telemetry.svg assets/singularity-end.svg
+          git add -- assets/activity.svg assets/activity-terrain.svg assets/singularity-hero.svg assets/singularity-telemetry.svg assets/singularity-end.svg
           if git diff --cached --quiet; then
             exit 0
           fi
