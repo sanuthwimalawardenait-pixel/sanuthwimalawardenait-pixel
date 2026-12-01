@@ -6,13 +6,20 @@
 
 I’m a **Data Science undergraduate** and a **Python and Java developer**. I’m interested in finding patterns in data, explaining what they mean, and turning those insights into useful software. I’m exploring practical applications of AI and machine learning while building **Ceylon SW Creative Co** and my personal portfolio.
 
-## Mission telemetry
+## Contribution terrain
 
 <p align="center">
-  <img src="./assets/singularity-telemetry.svg" alt="Monthly GitHub activity plotted as an orbit, with contribution totals, active days, and streaks." width="100%" />
+  <img src="./assets/activity-terrain.svg" alt="Animated gold terrain flyover of my public GitHub contributions. Each ridge represents a week, with a beacon on the busiest week." width="100%" />
 </p>
 
-<sub>The animation and charts use my public GitHub contribution calendar. The workflow checks for updates every 15 minutes.</sub>
+<sub>The terrain uses my public GitHub contribution calendar and checks for updates every 15 minutes.</sub>
+
+<details>
+<summary>See mission telemetry and monthly activity</summary>
+
+![Monthly GitHub activity plotted as an orbit, with contributions, active days, and streaks](./assets/singularity-telemetry.svg)
+
+</details>
 
 <details>
 <summary>See daily contributions for the last 30 days</summary>
