@@ -22,16 +22,18 @@ jobs:
     timeout-minutes: 5
     steps:
       - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683
-      - name: Render public contribution calendar
-        run: python3 scripts/render_activity.py
-      - name: Publish the refreshed card
+      - name: Render activity chart and Intaglio artwork
         run: |
-          if git diff --quiet -- assets/activity.svg; then
+          python3 scripts/render_activity.py --calendar-json "$RUNNER_TEMP/profile-calendar.json"
+          node scripts/intaglio/render.mjs "$RUNNER_TEMP/profile-calendar.json"
+      - name: Publish refreshed profile artwork
+        run: |
+          git add -- assets/activity.svg assets/intaglio-certificate.svg assets/intaglio-coupons.svg assets/intaglio-counterfoil.svg
+          if git diff --cached --quiet; then
             exit 0
           fi
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add -- assets/activity.svg
-          git commit -m 'Refresh profile activity card'
+          git commit -m 'Refresh profile activity and Intaglio artwork'
           git pull --rebase origin main
           git push origin HEAD:main
