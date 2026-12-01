@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="460" viewBox="0 0 1200 460" role="img" aria-labelledby="title description">
+  <title id="title">Sanuth Wimalawardena</title>
+  <desc id="description">A black and gold profile banner. Beside Sanuth’s name, a gold signal travels through a constellation of connected points.</desc>
+  <defs>
+    <radialGradient id="field">
+      <stop stop-color="#C7A65A" stop-opacity=".18"/>
+      <stop offset=".52" stop-color="#C7A65A" stop-opacity=".07"/>
+      <stop offset="1" stop-color="#C7A65A" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="divider">
+      <stop stop-color="#C7A65A"/>
+      <stop offset="1" stop-color="#C7A65A" stop-opacity=".05"/>
+    </linearGradient>
+    <pattern id="grid" width="28" height="28" x="10" y="6" patternUnits="userSpaceOnUse">
+      <path d="M28 0H0V28" fill="none" stroke="#C7A65A" stroke-opacity=".15"/>
+    </pattern>
+    <clipPath id="instrument">
+      <circle cx="923" cy="224" r="160"/>
+    </clipPath>
+  </defs>
+  <style>
+    @media (prefers-reduced-motion: no-preference) {
+      .dial { animation: reveal 1.4s cubic-bezier(.2,.7,.25,1) both; }
+      .first { animation: reveal 1.2s .1s cubic-bezier(.2,.7,.25,1) both; }
+      .last { animation: reveal 1.3s .28s cubic-bezier(.2,.7,.25,1) both; }
+      .details { animation: reveal 1.1s .62s cubic-bezier(.2,.7,.25,1) both; }
+      .signal { stroke-dasharray: .17 .83; animation: scan 7s 1s ease-in-out infinite; }
+      .pulse { transform-origin: 923px 167px; animation: pulse 7s 1s ease-out infinite; }
+    }
+    @keyframes reveal {
+      from { opacity: 0; transform: translateY(13px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes scan {
+      0% { stroke-dashoffset: .17; opacity: 0; }
+      9% { opacity: 1; }
+      58% { opacity: 1; }
+      71%, 100% { stroke-dashoffset: -1; opacity: 0; }
+    }
+    @keyframes pulse {
+      0%, 27% { transform: scale(.85); opacity: 0; }
+      32% { opacity: .8; }
+      57%, 100% { transform: scale(2.5); opacity: 0; }
+    }
+  </style>
+
+  <rect width="1200" height="460" fill="#080807"/>
+  <ellipse cx="923" cy="224" rx="290" ry="245" fill="url(#field)"/>
+  <path d="M38 50V27h1124v23M38 409v24h1124v-24" stroke="#C7A65A" stroke-opacity=".55" fill="none"/>
+  <path d="M72 85h32" stroke="#C7A65A" stroke-width="2"/>
+  <path d="M72 362h544" stroke="url(#divider)" opacity=".78"/>
+
+  <g fill="#FFFFFF" font-family="Georgia, 'Times New Roman', serif">
+    <text class="first" x="68" y="191" font-size="97">Sanuth</text>
+    <text class="last" x="69" y="281" font-size="83">Wimalawardena</text>
+  </g>
+  <g class="details" font-family="Arial, Helvetica, sans-serif">
+    <text x="72" y="331" fill="#C7A65A" font-size="21" letter-spacing="3">DATA SCIENCE UNDERGRADUATE</text>
+    <text x="72" y="399" fill="#FFFFFF" font-size="20">Python &amp; Java Developer</text>
+  </g>
+
+  <g class="dial">
+    <g fill="none" stroke="#C7A65A">
+      <circle cx="923" cy="224" r="181" opacity=".42" stroke-dasharray="2 8"/>
+      <circle cx="923" cy="224" r="160" fill="url(#grid)" opacity=".65"/>
+      <circle cx="923" cy="224" r="116" opacity=".32"/>
+      <circle cx="923" cy="224" r="72" opacity=".22"/>
+      <path d="M729 224h388M923 39v370" opacity=".31" stroke-dasharray="4 6"/>
+      <path d="M763 224h12m296 0h12M923 64v12m0 296v12" opacity=".7"/>
+      <path d="M766 151A174 174 0 0 1 842 71m159 308a174 174 0 0 0 77-82" opacity=".85" stroke-width="2"/>
+    </g>
+    <g clip-path="url(#instrument)">
+      <path d="M786 283L826 210L874 253L923 167L976 205L1027 133L1062 206V385H786Z" fill="url(#field)" opacity=".9"/>
+      <path d="M786 283L826 210L874 253L923 167L976 205L1027 133L1062 206" fill="none" stroke="#C7A65A" stroke-width="1.8" stroke-linejoin="round"/>
+      <path d="M786 283L826 210L874 253L923 167L976 205L1027 133L1062 206" pathLength="1" class="signal" fill="none" stroke="#FFE3A3" stroke-width="3.5" stroke-linejoin="round" stroke-linecap="round" opacity="0"/>
+      <g fill="#080807" stroke="#C7A65A" stroke-width="1.7">
+        <circle cx="786" cy="283" r="4"/>
+        <circle cx="826" cy="210" r="5"/>
+        <circle cx="874" cy="253" r="4"/>
+        <circle cx="976" cy="205" r="5"/>
+        <circle cx="1027" cy="133" r="4"/>
+        <circle cx="1062" cy="206" r="4"/>
+      </g>
+      <circle class="pulse" cx="923" cy="167" r="11" fill="none" stroke="#C7A65A" stroke-width="1.5" opacity="0"/>
+      <path d="M923 156l3 8 8 3-8 3-3 8-3-8-8-3 8-3z" fill="#FFE3A3"/>
+      <g fill="#C7A65A" opacity=".53">
+        <circle cx="801" cy="165" r="2"/><circle cx="856" cy="147" r="2"/><circle cx="956" cy="115" r="2"/>
+        <circle cx="989" cy="288" r="2"/><circle cx="1039" cy="268" r="2"/><circle cx="879" cy="311" r="2"/>
+      </g>
+    </g>
+  </g>
+</svg>
