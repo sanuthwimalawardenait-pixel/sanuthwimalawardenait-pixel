@@ -1,8 +1,10 @@
 """Render the contribution counts visible on the public GitHub profile."""
 
+from argparse import ArgumentParser
 from datetime import date, datetime, timedelta, timezone
 from html.parser import HTMLParser
 from pathlib import Path
+import json
 import re
 from urllib.request import Request, urlopen
 
@@ -178,9 +180,17 @@ def render(calendar, today):
 
 
 def main():
+    arguments = ArgumentParser()
+    arguments.add_argument("--calendar-json", type=Path)
+    options = arguments.parse_args()
+
     today = datetime.now(timezone.utc).date()
     calendar = read_calendar(today)
     OUTPUT.write_text(render(calendar, today), encoding="utf-8")
+
+    if options.calendar_json:
+        records = [{"date": day.isoformat(), "count": count} for day, count in calendar]
+        options.calendar_json.write_text(json.dumps(records), encoding="utf-8")
 
 
 if __name__ == "__main__":
