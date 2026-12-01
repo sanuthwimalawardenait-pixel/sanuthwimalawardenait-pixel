@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="./assets/data-constellation.svg" alt="Sanuth Wimalawardena — Data Science &amp; Software Development" width="100%" />
+  <img src="./assets/intaglio-certificate.svg" alt="Sanuth Wimalawardena, Data Science undergraduate. An animated engraved certificate with a gold SW medallion and seal." width="100%" />
 </p>
 
 ## About me
@@ -16,6 +16,13 @@ I’m a **Data Science undergraduate** and a **Python and Java developer**. I’
 
 <sub>This dashboard checks my public GitHub contribution calendar every 15 minutes and updates as counts change.</sub>
 
+<details>
+<summary>Monthly contributions · Intaglio coupon sheet</summary>
+
+![Engraved coupon sheet showing GitHub contributions by month](./assets/intaglio-coupons.svg)
+
+</details>
+
 ## Focus & toolkit
 
 <p align="center">
@@ -27,3 +34,9 @@ I’m a **Data Science undergraduate** and a **Python and Java developer**. I’
 <p align="center">
   <img src="./assets/work-in-progress.svg" alt="Ceylon SW Creative Co, which I am building as its founder, and my personal portfolio are both in development." width="100%" />
 </p>
+
+<p align="center">
+  <img src="./assets/intaglio-counterfoil.svg" alt="Sanuth Wimalawardena's engraved Intaglio sign-off" width="100%" />
+</p>
+
+<sub>Artwork adapted from <a href="https://github.com/Dr-At0mic/README-Templates/releases/tag/v1.7.0">README Templates v1.7.0 · Intaglio</a>. <a href="./scripts/intaglio/render.mjs">Renderer source</a> · <a href="./scripts/intaglio/LICENSE">GPL v3 license</a>.</sub>
