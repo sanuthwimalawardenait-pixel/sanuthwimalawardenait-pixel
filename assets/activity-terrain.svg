@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1200" height="634" viewBox="0 0 1200 634" role="img" aria-labelledby="title description">
   <title id="title">Contribution terrain</title>
-  <desc id="description">Gold terrain built from 16 weeks of public GitHub contributions. Peak week: Nov 30 – Dec 4, 74 contributions.</desc>
+  <desc id="description">Gold terrain built from 16 weeks of public GitHub contributions. Peak week: Nov 30 – Dec 5, 74 contributions.</desc>
   <defs>
     <radialGradient id="glow">
       <stop stop-color="#C7A65A" stop-opacity=".13"/>
@@ -51,7 +51,7 @@
   <text x="54" y="111" fill="#D0C6B0" font-family="Arial, Helvetica, sans-serif" font-size="18">16 weeks of public GitHub activity</text>
   <g class="peak-label" text-anchor="end" font-family="Arial, Helvetica, sans-serif">
     <text x="1144" y="66" fill="#C7A65A" font-size="15" letter-spacing="2">BUSIEST WEEK</text>
-    <text x="1144" y="101" fill="#FFFFFF" font-size="25">Nov 30 – Dec 4 · 74 contributions</text>
+    <text x="1144" y="101" fill="#FFFFFF" font-size="25">Nov 30 – Dec 5 · 74 contributions</text>
   </g>
   <path d="M52 133h1096" stroke="#C7A65A" stroke-opacity=".35"/>
   <g clip-path="url(#viewport)">
@@ -72,6 +72,6 @@
   <path d="M52 562h1096" stroke="#C7A65A" stroke-opacity=".35"/>
   <g fill="#D0C6B0" font-family="Arial, Helvetica, sans-serif" font-size="17">
     <text x="53" y="592">Each ridge is one week · height shows contribution volume</text>
-    <text x="1146" y="592" text-anchor="end">Aug 17 – Dec 4, 2026</text>
+    <text x="1146" y="592" text-anchor="end">Aug 17 – Dec 5, 2026</text>
   </g>
 </svg>
