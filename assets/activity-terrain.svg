@@ -72,6 +72,6 @@
   <path d="M52 562h1096" stroke="#C7A65A" stroke-opacity=".35"/>
   <g fill="#D0C6B0" font-family="Arial, Helvetica, sans-serif" font-size="17">
     <text x="53" y="592">Each ridge is one week · height shows contribution volume</text>
-    <text x="1146" y="592" text-anchor="end">Aug 24 – Dec 11, 2026</text>
+    <text x="1146" y="592" text-anchor="end">Aug 24 – Dec 12, 2026</text>
   </g>
 </svg>
