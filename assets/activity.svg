@@ -20,7 +20,7 @@
   <path d="M44 45h33m833 0h-33" stroke="#C7A65A" stroke-width="2"/>
   <g font-family="Arial, Helvetica, sans-serif">
     <text x="44" y="87" fill="#FFFFFF" font-family="Georgia, serif" font-size="34">GitHub activity</text>
-    <text x="916" y="85" text-anchor="end" fill="#D0C6B0" font-size="17">Dec 14, 2025 – Dec 19, 2026</text>
+    <text x="916" y="85" text-anchor="end" fill="#D0C6B0" font-size="17">Dec 21, 2025 – Dec 20, 2026</text>
     
     <rect x="44" y="121" width="190" height="93" fill="#11100C" stroke="#C7A65A" stroke-opacity=".34"/>
     <text x="139" y="161" text-anchor="middle" fill="#FFFFFF" font-family="Georgia, serif" font-size="32">406</text>
@@ -36,13 +36,13 @@
     <text x="820" y="190" text-anchor="middle" fill="#D0C6B0" font-size="17">Longest streak</text>
     <text x="44" y="263" fill="#FFFFFF" font-size="22">Daily contributions · 30 days</text>
     <text x="916" y="263" text-anchor="end" fill="#C7A65A" font-size="17">Peak · 44</text>
-    <g fill="#D0C6B0" font-size="16"><path d="M89 493.00H918" stroke="#C7A65A" opacity=".19"/><text x="75" y="499.00" text-anchor="end">0</text><path d="M89 444.25H918" stroke="#C7A65A" opacity=".19"/><text x="75" y="450.25" text-anchor="end">11</text><path d="M89 395.50H918" stroke="#C7A65A" opacity=".19"/><text x="75" y="401.50" text-anchor="end">22</text><path d="M89 346.75H918" stroke="#C7A65A" opacity=".19"/><text x="75" y="352.75" text-anchor="end">33</text><path d="M89 298.00H918" stroke="#C7A65A" opacity=".19"/><text x="75" y="304.00" text-anchor="end">44</text><text x="89.00" y="522" text-anchor="start">Nov 20</text><text x="289.10" y="522" text-anchor="middle">Nov 27</text><text x="489.21" y="522" text-anchor="middle">Dec 4</text><text x="689.31" y="522" text-anchor="middle">Dec 11</text><text x="918.00" y="522" text-anchor="end">Dec 19</text></g>
+    <g fill="#D0C6B0" font-size="16"><path d="M89 493.00H918" stroke="#C7A65A" opacity=".19"/><text x="75" y="499.00" text-anchor="end">0</text><path d="M89 444.25H918" stroke="#C7A65A" opacity=".19"/><text x="75" y="450.25" text-anchor="end">11</text><path d="M89 395.50H918" stroke="#C7A65A" opacity=".19"/><text x="75" y="401.50" text-anchor="end">22</text><path d="M89 346.75H918" stroke="#C7A65A" opacity=".19"/><text x="75" y="352.75" text-anchor="end">33</text><path d="M89 298.00H918" stroke="#C7A65A" opacity=".19"/><text x="75" y="304.00" text-anchor="end">44</text><text x="89.00" y="522" text-anchor="start">Nov 21</text><text x="289.10" y="522" text-anchor="middle">Nov 28</text><text x="489.21" y="522" text-anchor="middle">Dec 5</text><text x="689.31" y="522" text-anchor="middle">Dec 12</text><text x="918.00" y="522" text-anchor="end">Dec 20</text></g>
     <g class="chart-fill">
-      <path d="M89.00 493.00 L117.59 484.14 L146.17 493.00 L174.76 493.00 L203.34 488.57 L231.93 493.00 L260.52 488.57 L289.10 493.00 L317.69 493.00 L346.28 493.00 L374.86 346.75 L403.45 324.59 L432.03 493.00 L460.62 479.70 L489.21 493.00 L517.79 368.91 L546.38 298.00 L574.97 475.27 L603.55 475.27 L632.14 488.57 L660.72 453.11 L689.31 346.75 L717.90 439.82 L746.48 386.64 L775.07 377.77 L803.66 426.52 L832.24 337.89 L860.83 386.64 L889.41 466.41 L918.00 422.09 L918 493 H89Z" fill="url(#area)"/>
-      <circle cx="546.38" cy="298.00" r="5" fill="#FFFFFF" stroke="#C7A65A" stroke-width="2"/>
+      <path d="M89.00 484.14 L117.59 493.00 L146.17 493.00 L174.76 488.57 L203.34 493.00 L231.93 488.57 L260.52 493.00 L289.10 493.00 L317.69 493.00 L346.28 346.75 L374.86 324.59 L403.45 493.00 L432.03 479.70 L460.62 493.00 L489.21 368.91 L517.79 298.00 L546.38 475.27 L574.97 475.27 L603.55 488.57 L632.14 453.11 L660.72 346.75 L689.31 439.82 L717.90 386.64 L746.48 377.77 L775.07 426.52 L803.66 337.89 L832.24 386.64 L860.83 466.41 L889.41 422.09 L918.00 493.00 L918 493 H89Z" fill="url(#area)"/>
+      <circle cx="517.79" cy="298.00" r="5" fill="#FFFFFF" stroke="#C7A65A" stroke-width="2"/>
     </g>
-    <path class="trace" pathLength="1" d="M89.00 493.00 L117.59 484.14 L146.17 493.00 L174.76 493.00 L203.34 488.57 L231.93 493.00 L260.52 488.57 L289.10 493.00 L317.69 493.00 L346.28 493.00 L374.86 346.75 L403.45 324.59 L432.03 493.00 L460.62 479.70 L489.21 493.00 L517.79 368.91 L546.38 298.00 L574.97 475.27 L603.55 475.27 L632.14 488.57 L660.72 453.11 L689.31 346.75 L717.90 439.82 L746.48 386.64 L775.07 377.77 L803.66 426.52 L832.24 337.89 L860.83 386.64 L889.41 466.41 L918.00 422.09" fill="none" stroke="#C7A65A" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
+    <path class="trace" pathLength="1" d="M89.00 484.14 L117.59 493.00 L146.17 493.00 L174.76 488.57 L203.34 493.00 L231.93 488.57 L260.52 493.00 L289.10 493.00 L317.69 493.00 L346.28 346.75 L374.86 324.59 L403.45 493.00 L432.03 479.70 L460.62 493.00 L489.21 368.91 L517.79 298.00 L546.38 475.27 L574.97 475.27 L603.55 488.57 L632.14 453.11 L660.72 346.75 L689.31 439.82 L717.90 386.64 L746.48 377.77 L775.07 426.52 L803.66 337.89 L832.24 386.64 L860.83 466.41 L889.41 422.09 L918.00 493.00" fill="none" stroke="#C7A65A" stroke-width="2.8" stroke-linejoin="round" stroke-linecap="round"/>
     <text x="44" y="549" fill="#D0C6B0" font-size="15">Source · GitHub public profile calendar</text>
-    <text x="916" y="549" text-anchor="end" fill="#D0C6B0" font-size="15">Updated Dec 19, 2026 (UTC)</text>
+    <text x="916" y="549" text-anchor="end" fill="#D0C6B0" font-size="15">Updated Dec 20, 2026 (UTC)</text>
   </g>
 </svg>
